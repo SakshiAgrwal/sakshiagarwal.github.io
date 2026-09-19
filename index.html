@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakshi Agarwal — Ruby on Rails Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F6F5F1;
+    --ink: #1C1E1B;
+    --muted: #5B5F5A;
+    --accent: #24435F;
+    --signal: #2F6E4F;
+    --rule: #D8D5CC;
+    --rule-strong: #B8B4A8;
+    --card-bg: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16181A;
+      --ink: #EDECE7;
+      --muted: #9A9D96;
+      --accent: #7CA6C9;
+      --signal: #6FBF95;
+      --rule: #33362F;
+      --rule-strong: #45483F;
+      --card-bg: #1E2022;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16181A;
+    --ink: #EDECE7;
+    --muted: #9A9D96;
+    --accent: #7CA6C9;
+    --signal: #6FBF95;
+    --rule: #33362F;
+    --rule-strong: #45483F;
+    --card-bg: #1E2022;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  .mono {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  /* ---------- Header ---------- */
+  header.hero {
+    margin-bottom: 56px;
+  }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+  .location-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+    max-width: 13ch;
+  }
+  .title-line {
+    font-size: 17px;
+    color: var(--accent);
+    font-weight: 500;
+    margin: 0 0 26px;
+  }
+  .summary-statement {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 21px;
+    line-height: 1.5;
+    color: var(--ink);
+    margin: 0 0 28px;
+    max-width: 48ch;
+    font-weight: 400;
+  }
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 22px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13.5px;
+  }
+  .contact-row a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  .contact-row a:hover, .contact-row a:focus-visible {
+    border-bottom-color: var(--accent);
+  }
+  .contact-row span {
+    color: var(--muted);
+  }
+
+  /* ---------- Metrics strip ---------- */
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--rule-strong);
+    border-bottom: 1px solid var(--rule-strong);
+    margin-bottom: 64px;
+  }
+  .metric {
+    padding: 20px 16px 20px 0;
+    border-left: 1px solid var(--rule);
+  }
+  .metric:first-child { border-left: none; padding-left: 0; }
+  .metric-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 26px;
+    font-weight: 500;
+    color: var(--signal);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .metric-label {
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.4;
+    max-width: 16ch;
+  }
+  @media (max-width: 560px) {
+    .metrics { grid-template-columns: repeat(2, 1fr); row-gap: 20px; }
+    .metric:nth-child(3) { border-left: none; padding-left: 0; }
+  }
+
+  /* ---------- Section framing ---------- */
+  section { margin-bottom: 56px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--rule-strong);
+    padding-bottom: 10px;
+    margin-bottom: 28px;
+  }
+  h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-weight: 600;
+    font-size: 22px;
+    margin: 0;
+  }
+  .section-count {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  /* ---------- Scope ---------- */
+  .scope-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 32px;
+  }
+  @media (max-width: 560px) {
+    .scope-grid { grid-template-columns: 1fr; }
+  }
+  .scope-item {
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+  }
+  .scope-item h3 {
+    font-size: 14.5px;
+    font-weight: 600;
+    margin: 0 0 6px;
+  }
+  .scope-item p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  /* ---------- Experience ---------- */
+  .role {
+    margin-bottom: 40px;
+  }
+  .role:last-child { margin-bottom: 0; }
+  .role-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+  .role-title {
+    font-weight: 600;
+    font-size: 16.5px;
+  }
+  .role-dates {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .role-company {
+    color: var(--accent);
+    font-size: 14.5px;
+    margin-bottom: 14px;
+  }
+  ul.bullets {
+    margin: 0;
+    padding-left: 18px;
+  }
+  ul.bullets li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  ul.bullets li:last-child { margin-bottom: 0; }
+  ul.bullets li::marker {
+    color: var(--rule-strong);
+  }
+  .stat {
+    color: var(--signal);
+    font-weight: 500;
+  }
+
+  /* ---------- Projects ---------- */
+  .project {
+    border-left: 2px solid var(--rule-strong);
+    padding-left: 18px;
+    margin-bottom: 28px;
+  }
+  .project:last-child { margin-bottom: 0; }
+  .project-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .project-name {
+    font-weight: 600;
+    font-size: 15.5px;
+  }
+  .project-duration {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .project-desc {
+    font-size: 14.5px;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  /* ---------- Skills ---------- */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 32px;
+  }
+  @media (max-width: 560px) {
+    .skills-grid { grid-template-columns: 1fr; }
+  }
+  .skill-group-title {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+    margin-bottom: 10px;
+  }
+  .skill-list {
+    font-size: 14.5px;
+    line-height: 1.9;
+  }
+
+  /* ---------- Education ---------- */
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--rule);
+    flex-wrap: wrap;
+  }
+  .edu-row:last-child { border-bottom: none; }
+  .edu-name { font-weight: 500; font-size: 15px; }
+  .edu-meta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--rule-strong);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  footer .note {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  footer a.cta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13.5px;
+    color: var(--accent);
+    text-decoration: none;
+    border: 1px solid var(--accent);
+    padding: 8px 14px;
+    border-radius: 2px;
+  }
+  footer a.cta:hover, footer a.cta:focus-visible {
+    background: var(--accent);
+    color: var(--bg);
+  }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 34px; }
+    .wrap { padding: 40px 18px 72px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-top">
+      <span class="location-tag">AGRA, INDIA — AVAILABLE FOR CONTRACT</span>
+    </div>
+    <h1>Sakshi Agarwal</h1>
+    <p class="title-line">Ruby on Rails Engineer — architecture, reliability &amp; delivery at staff scope</p>
+    <p class="summary-statement">I own backend architecture for multi-tenant SaaS platforms — order management, payments, and messaging — and the reliability of what ships. I review code, mentor engineers, and I'm usually the one called in when production breaks.</p>
+    <div class="contact-row">
+      <a href="mailto:agarwalsakshi0504@gmail.com">agarwalsakshi0504@gmail.com</a>
+      <span>+91&nbsp;80774&nbsp;46657</span>
+    </div>
+  </header>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="metric-num">99.9%</div>
+      <div class="metric-label">platform uptime on multi-tenant SaaS systems</div>
+    </div>
+    <div class="metric">
+      <div class="metric-num">-30%</div>
+      <div class="metric-label">production downtime, order management APIs</div>
+    </div>
+    <div class="metric">
+      <div class="metric-num">+40%</div>
+      <div class="metric-label">data retrieval speed after query optimization</div>
+    </div>
+    <div class="metric">
+      <div class="metric-num">5&nbsp;yrs</div>
+      <div class="metric-label">building production Rails systems</div>
+    </div>
+  </div>
+
+  <section id="scope">
+    <div class="section-head">
+      <h2>Scope &amp; ownership</h2>
+    </div>
+    <div class="scope-grid">
+      <div class="scope-item">
+        <h3>Architecture</h3>
+        <p>Designs backend systems for scalability, security, and long-term maintainability — not just the next release.</p>
+      </div>
+      <div class="scope-item">
+        <h3>Incident response</h3>
+        <p>Runs root-cause analysis on critical production failures and ships fixes that hold, not patches.</p>
+      </div>
+      <div class="scope-item">
+        <h3>Mentorship</h3>
+        <p>Reviews code, sets quality standards, and coaches junior engineers as part of the day-to-day, not a side project.</p>
+      </div>
+      <div class="scope-item">
+        <h3>Cross-functional delivery</h3>
+        <p>Works directly with product, QA, and external stakeholders to turn requirements into systems that hold up in production.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head">
+      <h2>Experience</h2>
+      <span class="section-count mono">03 roles</span>
+    </div>
+
+    <div class="role">
+      <div class="role-head">
+        <span class="role-title">Senior Software Engineer, Ruby on Rails</span>
+        <span class="role-dates">Aug 2024 — present</span>
+      </div>
+      <div class="role-company">Prismeberry Technologies · Noida, India</div>
+      <ul class="bullets">
+        <li>Architected order placement and cancellation APIs, cutting production downtime by <span class="stat">30%</span>.</li>
+        <li>Optimized SQL queries and database operations across large-scale datasets, improving retrieval performance by <span class="stat">40%</span>.</li>
+        <li>Traced and fixed payment and refund discrepancies across web and mobile, improving transaction accuracy by <span class="stat">25%</span>.</li>
+        <li>Led root-cause analysis on critical production incidents, raising overall system reliability by <span class="stat">35%</span>.</li>
+        <li>Designed multi-tenant SaaS architecture with secure logical data isolation for enterprise clients, holding <span class="stat">99.9%</span> availability.</li>
+        <li>Reviewed code and mentored junior engineers, raising quality standards across the team.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head">
+        <span class="role-title">Software Engineer</span>
+        <span class="role-dates">Nov 2023 — Jul 2024</span>
+      </div>
+      <div class="role-company">Linksoft Technologies</div>
+      <ul class="bullets">
+        <li>Built and maintained full-stack applications on Ruby on Rails with React.js on the front end.</li>
+        <li>Shipped multi-language support, lifting user engagement in international markets by <span class="stat">30%</span>.</li>
+        <li>Integrated React components with the Rails backend, improving performance by <span class="stat">20%</span> and cutting defect rates.</li>
+        <li>Ran code reviews and knowledge-sharing sessions that lifted team productivity by <span class="stat">40%</span>.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head">
+        <span class="role-title">Software Engineer</span>
+        <span class="role-dates">Jan 2021 — Oct 2023</span>
+      </div>
+      <div class="role-company">Prosperix</div>
+      <ul class="bullets">
+        <li>Developed and maintained Ruby on Rails web applications end to end.</li>
+        <li>Optimized application and database performance, improving response times.</li>
+        <li>Diagnosed and resolved technical issues across the stack alongside cross-functional teams.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-head">
+      <h2>Selected projects</h2>
+      <span class="section-count mono">04 shipped</span>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">Multi-tenant SaaS platform for enterprise clients</span>
+        <span class="project-duration mono">12 months</span>
+      </div>
+      <p class="project-desc">Built and maintained a multi-tenant architecture with strict data isolation across enterprise clients. Designed logical data segregation and flexible user-entity mapping for onboarding, cutting cross-tenant data conflicts by 10% while holding 99.9% uptime.</p>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">Order management system stabilization</span>
+        <span class="project-duration mono">3 months</span>
+      </div>
+      <p class="project-desc">Debugged failures in the order cancellation API, tracing discrepancies between placement and cancellation workflows through complex logs. Reduced production failures by 30% and resolved high-priority defects against tight release deadlines.</p>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">Payment and transaction integrity system</span>
+        <span class="project-duration mono">2 months</span>
+      </div>
+      <p class="project-desc">Integrated and stabilized SMS delivery for transactional messages, resolving sender ID and API compatibility failures while keeping URL whitelisting and formatting compliant with telecom regulations.</p>
+    </div>
+
+    <div class="project">
+      <div class="project-head">
+        <span class="project-name">Data management and system optimization</span>
+        <span class="project-duration mono">2 months</span>
+      </div>
+      <p class="project-desc">Rewrote slow SQL queries for large-scale datasets, ran bulk data-correction scripts for user management, and resolved inconsistencies in user activation state across systems.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head">
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div>
+        <div class="skill-group-title">ENGINEERING LEADERSHIP</div>
+        <div class="skill-list">Code review &amp; quality standards<br>Incident management &amp; postmortems<br>Mentorship &amp; coaching<br>Sprint planning</div>
+      </div>
+      <div>
+        <div class="skill-group-title">BACKEND ARCHITECTURE</div>
+        <div class="skill-list">API design &amp; REST standards<br>Microservices<br>Database query optimization<br>CI/CD pipelines<br>Redis caching</div>
+      </div>
+      <div>
+        <div class="skill-group-title">TECHNICAL</div>
+        <div class="skill-list">Ruby on Rails<br>PostgreSQL<br>Node.js<br>TypeScript<br>System design</div>
+      </div>
+      <div>
+        <div class="skill-group-title">DOMAINS</div>
+        <div class="skill-list">Order management<br>Payments &amp; refunds<br>Multi-tenant SaaS<br>Messaging &amp; SMS delivery</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-head">
+      <h2>Education</h2>
+    </div>
+    <div class="edu-row">
+      <span class="edu-name">M.Sc, Computer Science — Dayalbagh Educational Institute</span>
+      <span class="edu-meta">2020 · GPA 9.0/10</span>
+    </div>
+    <div class="edu-row">
+      <span class="edu-name">B.Sc, Computer Science — Dayalbagh Educational Institute</span>
+      <span class="edu-meta">2019 · GPA 9.2/10</span>
+    </div>
+  </section>
+
+  <footer>
+    <span class="note">Based in Agra, India · Open to freelance and contract Rails work</span>
+    <a class="cta" href="mailto:agarwalsakshi0504@gmail.com">Get in touch →</a>
+  </footer>
+
+</div>
+</body>
+</html>
