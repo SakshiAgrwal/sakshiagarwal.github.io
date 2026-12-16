@@ -3,456 +3,215 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sakshi Agarwal — Ruby on Rails Engineer</title>
+<title>Sakshi Agarwal — Senior Ruby on Rails Engineer | Available for full-time, anywhere</title>
+<meta name="description" content="Senior Ruby on Rails engineer with 6+ years building multi-tenant SaaS, payments and order systems. Open to full-time roles, remote or relocation, anywhere.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #F6F5F1;
-    --ink: #1C1E1B;
-    --muted: #5B5F5A;
-    --accent: #24435F;
-    --signal: #2F6E4F;
-    --rule: #D8D5CC;
-    --rule-strong: #B8B4A8;
-    --card-bg: #FFFFFF;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #16181A;
-      --ink: #EDECE7;
-      --muted: #9A9D96;
-      --accent: #7CA6C9;
-      --signal: #6FBF95;
-      --rule: #33362F;
-      --rule-strong: #45483F;
-      --card-bg: #1E2022;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #16181A;
-    --ink: #EDECE7;
-    --muted: #9A9D96;
-    --accent: #7CA6C9;
-    --signal: #6FBF95;
-    --rule: #33362F;
-    --rule-strong: #45483F;
-    --card-bg: #1E2022;
-  }
+:root{--bg:#F3F5F8;--card:#fff;--ink:#101828;--muted:#566075;--rule:#DCE1EA;--ruby:#C21F3A;--ruby-soft:#FBE9EC;--ok:#1F8F5F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0F17;--card:#131925;--ink:#EEF1F6;--muted:#9AA4B8;--rule:#232B3B;--ruby:#FF5A73;--ruby-soft:#2A1820;--ok:#4FD39A}}
+:root[data-theme="dark"]{--bg:#0B0F17;--card:#131925;--ink:#EEF1F6;--muted:#9AA4B8;--rule:#232B3B;--ruby:#FF5A73;--ruby-soft:#2A1820;--ok:#4FD39A}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ruby);outline-offset:3px}
+.w{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;margin:0;letter-spacing:-.02em}
+.mono{font-family:'JetBrains Mono',monospace}
 
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: 'IBM Plex Sans', system-ui, sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  .wrap {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 64px 24px 96px;
-  }
-  .mono {
-    font-family: 'IBM Plex Mono', monospace;
-  }
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:#0E1420;color:#EEF1F6;border-bottom:1px solid #1d2638}
+nav .w{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-family:'Bricolage Grotesque';font-weight:800;text-decoration:none;font-size:18px;margin-right:auto}
+.logo i{color:#FF5A73;font-style:normal}
+nav a.l{color:#B9C2D4;text-decoration:none;font-size:14.5px}nav a.l:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:#FF5A73;color:#1a0b10}.btn.p:hover{background:#ff7389}
+.btn.g{border-color:#33405a;color:#EEF1F6;background:transparent}.btn.g:hover{background:#1a2234}
+#theme{background:none;border:1px solid #33405a;color:#EEF1F6;border-radius:8px;width:38px;height:38px;cursor:pointer;font-size:16px}
+@media(max-width:760px){nav a.l{display:none}}
 
-  /* ---------- Header ---------- */
-  header.hero {
-    margin-bottom: 56px;
-  }
-  .hero-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    margin-bottom: 20px;
-    flex-wrap: wrap;
-  }
-  .location-tag {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 13px;
-    color: var(--muted);
-    letter-spacing: 0.02em;
-    white-space: nowrap;
-  }
-  h1 {
-    font-family: 'Source Serif 4', Georgia, serif;
-    font-weight: 600;
-    font-size: 48px;
-    line-height: 1.1;
-    margin: 0 0 4px;
-    letter-spacing: -0.01em;
-    max-width: 13ch;
-  }
-  .title-line {
-    font-size: 17px;
-    color: var(--accent);
-    font-weight: 500;
-    margin: 0 0 26px;
-  }
-  .summary-statement {
-    font-family: 'Source Serif 4', Georgia, serif;
-    font-size: 21px;
-    line-height: 1.5;
-    color: var(--ink);
-    margin: 0 0 28px;
-    max-width: 48ch;
-    font-weight: 400;
-  }
-  .contact-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 22px;
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 13.5px;
-  }
-  .contact-row a {
-    color: var(--accent);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-  }
-  .contact-row a:hover, .contact-row a:focus-visible {
-    border-bottom-color: var(--accent);
-  }
-  .contact-row span {
-    color: var(--muted);
-  }
+/* hero */
+.hero{background:#0E1420;color:#EEF1F6;padding:72px 0 88px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 10%,rgba(255,90,115,.16),transparent 70%)}
+.hero .w{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr}}
+.avail{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#cfd6e4;border:1px solid #2a3550;border-radius:99px;padding:6px 14px;margin-bottom:26px}
+.dot{width:9px;height:9px;border-radius:50%;background:#4FD39A;box-shadow:0 0 0 0 rgba(79,211,154,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(79,211,154,0)}100%{box-shadow:0 0 0 0 rgba(79,211,154,0)}}
+h1{font-size:clamp(44px,7vw,78px);line-height:1;font-weight:800}
+.role{font-family:'Bricolage Grotesque';font-size:clamp(19px,2.4vw,24px);color:#FF8CA0;margin:14px 0 22px;font-weight:500}
+.lede{color:#B9C2D4;font-size:18px;max-width:46ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.term{background:#080B12;border:1px solid #243049;border-radius:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);overflow:hidden}
+.tb{display:flex;gap:7px;padding:12px 14px;background:#111827;border-bottom:1px solid #243049;align-items:center}
+.tb i{width:11px;height:11px;border-radius:50%;background:#3a455e}.tb span{margin-left:auto;font-size:12px;color:#7c88a3}
+.tc{padding:18px;font-size:13px;line-height:1.75;min-height:290px;color:#cfd6e4;white-space:pre-wrap;word-break:break-word}
+.tc .pr{color:#FF5A73}.tc .s{color:#7ee0b0}.tc .k{color:#8fb4ff}
+.caret{display:inline-block;width:8px;height:15px;background:#FF5A73;vertical-align:-2px;animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:0}}
 
-  /* ---------- Metrics strip ---------- */
-  .metrics {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--rule-strong);
-    border-bottom: 1px solid var(--rule-strong);
-    margin-bottom: 64px;
-  }
-  .metric {
-    padding: 20px 16px 20px 0;
-    border-left: 1px solid var(--rule);
-  }
-  .metric:first-child { border-left: none; padding-left: 0; }
-  .metric-num {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 26px;
-    font-weight: 500;
-    color: var(--signal);
-    line-height: 1;
-    margin-bottom: 8px;
-  }
-  .metric-label {
-    font-size: 12.5px;
-    color: var(--muted);
-    line-height: 1.4;
-    max-width: 16ch;
-  }
-  @media (max-width: 560px) {
-    .metrics { grid-template-columns: repeat(2, 1fr); row-gap: 20px; }
-    .metric:nth-child(3) { border-left: none; padding-left: 0; }
-  }
+/* metrics */
+.metrics{margin-top:-44px;position:relative;z-index:2}
+.mg{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:0 18px 40px -22px rgba(16,24,40,.35)}
+.m{padding:24px 22px;border-left:1px solid var(--rule)}.m:first-child{border:0}
+.mn{font-family:'Bricolage Grotesque';font-size:38px;font-weight:800;color:var(--ruby);line-height:1}
+.ml{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.4}
+@media(max-width:700px){.mg{grid-template-columns:1fr 1fr}.m:nth-child(3){border-left:0}.m:nth-child(n+3){border-top:1px solid var(--rule)}}
 
-  /* ---------- Section framing ---------- */
-  section { margin-bottom: 56px; }
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    border-bottom: 1px solid var(--rule-strong);
-    padding-bottom: 10px;
-    margin-bottom: 28px;
-  }
-  h2 {
-    font-family: 'Source Serif 4', Georgia, serif;
-    font-weight: 600;
-    font-size: 22px;
-    margin: 0;
-  }
-  .section-count {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12.5px;
-    color: var(--muted);
-  }
+section{padding:76px 0 0}
+.sh{margin-bottom:30px}.sh h2{font-size:clamp(28px,4vw,38px)}.sh p{color:var(--muted);margin:8px 0 0;max-width:60ch}
 
-  /* ---------- Scope ---------- */
-  .scope-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px 32px;
-  }
-  @media (max-width: 560px) {
-    .scope-grid { grid-template-columns: 1fr; }
-  }
-  .scope-item {
-    padding-top: 14px;
-    border-top: 1px solid var(--rule);
-  }
-  .scope-item h3 {
-    font-size: 14.5px;
-    font-weight: 600;
-    margin: 0 0 6px;
-  }
-  .scope-item p {
-    font-size: 14px;
-    color: var(--muted);
-    margin: 0;
-  }
+/* scope */
+.sg{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:700px){.sg{grid-template-columns:1fr}}
+.sc{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:24px}
+.sc h3{font-size:19px;margin-bottom:8px}.sc p{margin:0;color:var(--muted);font-size:15px}
 
-  /* ---------- Experience ---------- */
-  .role {
-    margin-bottom: 40px;
-  }
-  .role:last-child { margin-bottom: 0; }
-  .role-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    margin-bottom: 4px;
-    flex-wrap: wrap;
-  }
-  .role-title {
-    font-weight: 600;
-    font-size: 16.5px;
-  }
-  .role-dates {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12.5px;
-    color: var(--muted);
-    white-space: nowrap;
-  }
-  .role-company {
-    color: var(--accent);
-    font-size: 14.5px;
-    margin-bottom: 14px;
-  }
-  ul.bullets {
-    margin: 0;
-    padding-left: 18px;
-  }
-  ul.bullets li {
-    margin-bottom: 8px;
-    font-size: 15px;
-    color: var(--ink);
-  }
-  ul.bullets li:last-child { margin-bottom: 0; }
-  ul.bullets li::marker {
-    color: var(--rule-strong);
-  }
-  .stat {
-    color: var(--signal);
-    font-weight: 500;
-  }
+/* experience */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tab{font:500 14.5px 'Instrument Sans';padding:10px 16px;border-radius:99px;border:1px solid var(--rule);background:var(--card);color:var(--muted);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:28px}
+.panel[hidden]{display:none}
+.ph{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.ph h3{font-size:22px}.pd{font-size:13px;color:var(--muted)}
+.pc{color:var(--ruby);margin:2px 0 16px;font-weight:500}
+.panel ul{margin:0;padding-left:20px}.panel li{margin-bottom:10px}
+b.s{color:var(--ruby);font-weight:600}
 
-  /* ---------- Projects ---------- */
-  .project {
-    border-left: 2px solid var(--rule-strong);
-    padding-left: 18px;
-    margin-bottom: 28px;
-  }
-  .project:last-child { margin-bottom: 0; }
-  .project-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-bottom: 6px;
-  }
-  .project-name {
-    font-weight: 600;
-    font-size: 15.5px;
-  }
-  .project-duration {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px;
-    color: var(--muted);
-    white-space: nowrap;
-  }
-  .project-desc {
-    font-size: 14.5px;
-    color: var(--muted);
-    margin: 0;
-  }
+/* projects */
+.pj{background:var(--card);border:1px solid var(--rule);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.pj button{all:unset;box-sizing:border-box;width:100%;padding:20px 24px;display:flex;align-items:center;gap:16px;cursor:pointer}
+.pj button:focus-visible{outline:2px solid var(--ruby);outline-offset:-2px}
+.pj h3{font-size:18px;flex:1}.pj .du{font-size:12.5px;color:var(--muted)}
+.pj .pl{width:26px;height:26px;border-radius:50%;background:var(--ruby-soft);color:var(--ruby);display:grid;place-items:center;font-weight:700;transition:transform .25s}
+.pj[data-open="true"] .pl{transform:rotate(45deg)}
+.pb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.pj[data-open="true"] .pb{grid-template-rows:1fr}
+.pb>div{overflow:hidden}.pb p{margin:0;padding:0 24px 22px;color:var(--muted);font-size:15px}
 
-  /* ---------- Skills ---------- */
-  .skills-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 32px;
-  }
-  @media (max-width: 560px) {
-    .skills-grid { grid-template-columns: 1fr; }
-  }
-  .skill-group-title {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px;
-    color: var(--muted);
-    letter-spacing: 0.02em;
-    margin-bottom: 10px;
-  }
-  .skill-list {
-    font-size: 14.5px;
-    line-height: 1.9;
-  }
+/* skills */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{font:500 14px 'Instrument Sans';padding:8px 14px;border-radius:99px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ruby);border-color:var(--ruby);color:#fff}
+.skg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.skg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.skg{grid-template-columns:1fr}}
+.sk h3{font-size:15px;margin-bottom:10px;color:var(--muted);font-weight:700}
+.sk div{display:flex;flex-direction:column;gap:2px}
+.sk span{padding:3px 0;font-size:15px;transition:opacity .2s}
+.sk.dim span:not(.hit){opacity:.28}
+.sk span.hit{color:var(--ruby);font-weight:600}
 
-  /* ---------- Education ---------- */
-  .edu-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--rule);
-    flex-wrap: wrap;
-  }
-  .edu-row:last-child { border-bottom: none; }
-  .edu-name { font-weight: 500; font-size: 15px; }
-  .edu-meta {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12.5px;
-    color: var(--muted);
-  }
+/* edu */
+.er{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--rule)}
+.er:last-child{border:0}.er b{font-weight:600}.er span{color:var(--muted);font-size:14px}
 
-  /* ---------- Footer ---------- */
-  footer {
-    border-top: 1px solid var(--rule-strong);
-    padding-top: 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-  footer .note {
-    font-size: 13px;
-    color: var(--muted);
-  }
-  footer a.cta {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 13.5px;
-    color: var(--accent);
-    text-decoration: none;
-    border: 1px solid var(--accent);
-    padding: 8px 14px;
-    border-radius: 2px;
-  }
-  footer a.cta:hover, footer a.cta:focus-visible {
-    background: var(--accent);
-    color: var(--bg);
-  }
-
-  @media (max-width: 480px) {
-    h1 { font-size: 34px; }
-    .wrap { padding: 40px 18px 72px; }
-  }
+/* contact */
+.contact{margin-top:76px;background:#0E1420;color:#EEF1F6;padding:72px 0}
+.contact h2{font-size:clamp(30px,5vw,50px);max-width:16ch}
+.contact .lede{margin-top:14px}
+.cg{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+@media(max-width:700px){.cg{grid-template-columns:1fr}}
+.cc{display:flex;align-items:center;gap:16px;background:#131B2C;border:1px solid #243049;border-radius:12px;padding:18px 20px;text-decoration:none;transition:border-color .2s,transform .2s}
+.cc:hover{border-color:#FF5A73;transform:translateY(-3px)}
+.ci{width:42px;height:42px;border-radius:10px;background:#1d2840;display:grid;place-items:center;font-size:19px;flex:none}
+.cc small{display:block;color:#8d99b3;font-size:12.5px}.cc strong{font-weight:600;font-size:15.5px;word-break:break-all}
+.cc .cp{margin-left:auto;font:500 12px 'JetBrains Mono';color:#FF8CA0;background:none;border:1px solid #33405a;border-radius:6px;padding:5px 9px;cursor:pointer}
+footer{background:#0E1420;color:#7c88a3;font-size:13.5px;padding:0 0 32px;text-align:center}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,80px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:8px;font-size:14px;transition:transform .3s;z-index:30}
+#toast.on{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="hero">
-    <div class="hero-top">
-      <span class="location-tag">AGRA, INDIA — AVAILABLE FOR CONTRACT</span>
-    </div>
-    <h1>Sakshi Agarwal</h1>
-    <p class="title-line">Ruby on Rails Engineer — architecture, reliability &amp; delivery at staff scope</p>
-    <p class="summary-statement">I own backend architecture for multi-tenant SaaS platforms — order management, payments, and messaging — and the reliability of what ships. I review code, mentor engineers, and I'm usually the one called in when production breaks.</p>
-    <div class="contact-row">
-      <a href="mailto:agarwalsakshi0504@gmail.com">agarwalsakshi0504@gmail.com</a>
-      <span>+91&nbsp;80774&nbsp;46657</span>
-    </div>
-  </header>
+<nav>
+  <div class="w">
+    <a class="logo" href="#top">sakshi<i>.</i>rb</a>
+    <a class="l" href="#experience">Experience</a>
+    <a class="l" href="#projects">Projects</a>
+    <a class="l" href="#skills">Skills</a>
+    <a class="l" href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
+    <a class="btn p" href="tel:+918077446657">Call me</a>
+  </div>
+</nav>
 
-  <div class="metrics">
-    <div class="metric">
-      <div class="metric-num">99.9%</div>
-      <div class="metric-label">platform uptime on multi-tenant SaaS systems</div>
+<header class="hero" id="top">
+  <div class="w">
+    <div>
+      <div class="avail"><span class="dot"></span>Open to full-time roles · Remote or relocation, anywhere</div>
+      <h1>Sakshi Agarwal</h1>
+      <p class="role">Senior Ruby on Rails Engineer · 6+ years</p>
+      <p class="lede">I own backend architecture for multi-tenant SaaS platforms: orders, payments and messaging. I review code, mentor engineers, and I'm usually the one called in when production breaks.</p>
+      <div class="cta">
+        <a class="btn p" href="mailto:agarwalsakshi0504@gmail.com">Email me</a>
+        <a class="btn g" href="https://www.linkedin.com/in/sakshi-agarwal-681866176/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn g" href="tel:+918077446657">+91 80774 46657</a>
+      </div>
     </div>
-    <div class="metric">
-      <div class="metric-num">-30%</div>
-      <div class="metric-label">production downtime, order management APIs</div>
-    </div>
-    <div class="metric">
-      <div class="metric-num">+40%</div>
-      <div class="metric-label">data retrieval speed after query optimization</div>
-    </div>
-    <div class="metric">
-      <div class="metric-num">5&nbsp;yrs</div>
-      <div class="metric-label">building production Rails systems</div>
+    <div class="term mono" aria-label="Rails console summary of Sakshi's profile">
+      <div class="tb"><i></i><i></i><i></i><span>rails console</span></div>
+      <div class="tc" id="tc"></div>
     </div>
   </div>
+</header>
 
+<div class="w metrics">
+  <div class="mg">
+    <div class="m"><div class="mn" data-to="99.9" data-dec="1" data-suf="%">99.9%</div><div class="ml">platform uptime on multi-tenant SaaS systems</div></div>
+    <div class="m"><div class="mn" data-to="30" data-pre="−" data-suf="%">−30%</div><div class="ml">production downtime on order management APIs</div></div>
+    <div class="m"><div class="mn" data-to="40" data-pre="+" data-suf="%">+40%</div><div class="ml">data retrieval speed after query optimization</div></div>
+    <div class="m"><div class="mn" data-to="6" data-suf="+ yrs">6+ yrs</div><div class="ml">building production Rails systems</div></div>
+  </div>
+</div>
+
+<main class="w">
   <section id="scope">
-    <div class="section-head">
-      <h2>Scope &amp; ownership</h2>
-    </div>
-    <div class="scope-grid">
-      <div class="scope-item">
-        <h3>Architecture</h3>
-        <p>Designs backend systems for scalability, security, and long-term maintainability — not just the next release.</p>
-      </div>
-      <div class="scope-item">
-        <h3>Incident response</h3>
-        <p>Runs root-cause analysis on critical production failures and ships fixes that hold, not patches.</p>
-      </div>
-      <div class="scope-item">
-        <h3>Mentorship</h3>
-        <p>Reviews code, sets quality standards, and coaches junior engineers as part of the day-to-day, not a side project.</p>
-      </div>
-      <div class="scope-item">
-        <h3>Cross-functional delivery</h3>
-        <p>Works directly with product, QA, and external stakeholders to turn requirements into systems that hold up in production.</p>
-      </div>
+    <div class="sh"><h2>What I own</h2><p>Beyond shipping features, I take responsibility for how systems behave once they are live.</p></div>
+    <div class="sg">
+      <div class="sc"><h3>Architecture</h3><p>Designs backend systems for scalability, security and long-term maintainability, not just the next release.</p></div>
+      <div class="sc"><h3>Incident response</h3><p>Runs root-cause analysis on critical production failures and ships fixes that hold, not patches.</p></div>
+      <div class="sc"><h3>Mentorship</h3><p>Reviews code, sets quality standards and coaches junior engineers as part of the day-to-day.</p></div>
+      <div class="sc"><h3>Cross-functional delivery</h3><p>Works directly with product, QA and external stakeholders to turn requirements into systems that hold up.</p></div>
     </div>
   </section>
 
   <section id="experience">
-    <div class="section-head">
-      <h2>Experience</h2>
-      <span class="section-count mono">03 roles</span>
+    <div class="sh"><h2>Experience</h2><p>Select a company to see what I did there.</p></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p0">Prismeberry</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p1">Linksoft</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p2">Prosperix</button>
     </div>
-
-    <div class="role">
-      <div class="role-head">
-        <span class="role-title">Senior Software Engineer, Ruby on Rails</span>
-        <span class="role-dates">Aug 2024 — present</span>
-      </div>
-      <div class="role-company">Prismeberry Technologies · Noida, India</div>
-      <ul class="bullets">
-        <li>Architected order placement and cancellation APIs, cutting production downtime by <span class="stat">30%</span>.</li>
-        <li>Optimized SQL queries and database operations across large-scale datasets, improving retrieval performance by <span class="stat">40%</span>.</li>
-        <li>Traced and fixed payment and refund discrepancies across web and mobile, improving transaction accuracy by <span class="stat">25%</span>.</li>
-        <li>Led root-cause analysis on critical production incidents, raising overall system reliability by <span class="stat">35%</span>.</li>
-        <li>Designed multi-tenant SaaS architecture with secure logical data isolation for enterprise clients, holding <span class="stat">99.9%</span> availability.</li>
+    <div class="panel" id="p0" role="tabpanel">
+      <div class="ph"><h3>Senior Software Engineer, Ruby on Rails</h3><span class="pd mono">Aug 2024 – present</span></div>
+      <div class="pc">Prismeberry Technologies, Noida</div>
+      <ul>
+        <li>Architected order placement and cancellation APIs, cutting production downtime by <b class="s">30%</b>.</li>
+        <li>Optimized SQL queries and database operations across large datasets, improving retrieval performance by <b class="s">40%</b>.</li>
+        <li>Traced and fixed payment and refund discrepancies across web and mobile, improving transaction accuracy by <b class="s">25%</b>.</li>
+        <li>Led root-cause analysis on critical production incidents, raising system reliability by <b class="s">35%</b>.</li>
+        <li>Designed multi-tenant SaaS architecture with secure logical data isolation for enterprise clients, holding <b class="s">99.9%</b> availability.</li>
         <li>Reviewed code and mentored junior engineers, raising quality standards across the team.</li>
       </ul>
     </div>
-
-    <div class="role">
-      <div class="role-head">
-        <span class="role-title">Software Engineer</span>
-        <span class="role-dates">Nov 2023 — Jul 2024</span>
-      </div>
-      <div class="role-company">Linksoft Technologies</div>
-      <ul class="bullets">
+    <div class="panel" id="p1" role="tabpanel" hidden>
+      <div class="ph"><h3>Software Engineer</h3><span class="pd mono">Nov 2023 – Jul 2024</span></div>
+      <div class="pc">Linksoft Technologies</div>
+      <ul>
         <li>Built and maintained full-stack applications on Ruby on Rails with React.js on the front end.</li>
-        <li>Shipped multi-language support, lifting user engagement in international markets by <span class="stat">30%</span>.</li>
-        <li>Integrated React components with the Rails backend, improving performance by <span class="stat">20%</span> and cutting defect rates.</li>
-        <li>Ran code reviews and knowledge-sharing sessions that lifted team productivity by <span class="stat">40%</span>.</li>
+        <li>Shipped multi-language support, lifting user engagement in international markets by <b class="s">30%</b>.</li>
+        <li>Integrated React components with the Rails backend, improving performance by <b class="s">20%</b> and cutting defect rates.</li>
+        <li>Ran code reviews and knowledge-sharing sessions that lifted team productivity by <b class="s">40%</b>.</li>
       </ul>
     </div>
-
-    <div class="role">
-      <div class="role-head">
-        <span class="role-title">Software Engineer</span>
-        <span class="role-dates">Jan 2021 — Oct 2023</span>
-      </div>
-      <div class="role-company">Prosperix</div>
-      <ul class="bullets">
+    <div class="panel" id="p2" role="tabpanel" hidden>
+      <div class="ph"><h3>Software Engineer</h3><span class="pd mono">Jan 2021 – Oct 2023</span></div>
+      <div class="pc">Prosperix</div>
+      <ul>
         <li>Developed and maintained Ruby on Rails web applications end to end.</li>
         <li>Optimized application and database performance, improving response times.</li>
         <li>Diagnosed and resolved technical issues across the stack alongside cross-functional teams.</li>
@@ -461,87 +220,164 @@
   </section>
 
   <section id="projects">
-    <div class="section-head">
-      <h2>Selected projects</h2>
-      <span class="section-count mono">04 shipped</span>
-    </div>
-
-    <div class="project">
-      <div class="project-head">
-        <span class="project-name">Multi-tenant SaaS platform for enterprise clients</span>
-        <span class="project-duration mono">12 months</span>
-      </div>
-      <p class="project-desc">Built and maintained a multi-tenant architecture with strict data isolation across enterprise clients. Designed logical data segregation and flexible user-entity mapping for onboarding, cutting cross-tenant data conflicts by 10% while holding 99.9% uptime.</p>
-    </div>
-
-    <div class="project">
-      <div class="project-head">
-        <span class="project-name">Order management system stabilization</span>
-        <span class="project-duration mono">3 months</span>
-      </div>
-      <p class="project-desc">Debugged failures in the order cancellation API, tracing discrepancies between placement and cancellation workflows through complex logs. Reduced production failures by 30% and resolved high-priority defects against tight release deadlines.</p>
-    </div>
-
-    <div class="project">
-      <div class="project-head">
-        <span class="project-name">Payment and transaction integrity system</span>
-        <span class="project-duration mono">2 months</span>
-      </div>
-      <p class="project-desc">Integrated and stabilized SMS delivery for transactional messages, resolving sender ID and API compatibility failures while keeping URL whitelisting and formatting compliant with telecom regulations.</p>
-    </div>
-
-    <div class="project">
-      <div class="project-head">
-        <span class="project-name">Data management and system optimization</span>
-        <span class="project-duration mono">2 months</span>
-      </div>
-      <p class="project-desc">Rewrote slow SQL queries for large-scale datasets, ran bulk data-correction scripts for user management, and resolved inconsistencies in user activation state across systems.</p>
-    </div>
+    <div class="sh"><h2>Selected projects</h2><p>Open a project for the details.</p></div>
+    <div class="pj" data-open="true"><button aria-expanded="true"><h3>Multi-tenant SaaS platform for enterprise clients</h3><span class="du mono">12 months</span><span class="pl">+</span></button><div class="pb"><div><p>Built and maintained a multi-tenant architecture with strict data isolation across enterprise clients. Designed logical data segregation and flexible user-entity mapping for onboarding, cutting cross-tenant data conflicts by 10% while holding 99.9% uptime.</p></div></div></div>
+    <div class="pj" data-open="false"><button aria-expanded="false"><h3>Order management system stabilization</h3><span class="du mono">3 months</span><span class="pl">+</span></button><div class="pb"><div><p>Debugged failures in the order cancellation API, tracing discrepancies between placement and cancellation workflows through complex logs. Reduced production failures by 30% and resolved high-priority defects against tight release deadlines.</p></div></div></div>
+    <div class="pj" data-open="false"><button aria-expanded="false"><h3>Payment and transaction integrity system</h3><span class="du mono">2 months</span><span class="pl">+</span></button><div class="pb"><div><p>Integrated and stabilized SMS delivery for transactional messages, resolving sender ID and API compatibility failures while keeping URL whitelisting and formatting compliant with telecom regulations.</p></div></div></div>
+    <div class="pj" data-open="false"><button aria-expanded="false"><h3>Data management and system optimization</h3><span class="du mono">2 months</span><span class="pl">+</span></button><div class="pb"><div><p>Rewrote slow SQL queries for large-scale datasets, ran bulk data-correction scripts for user management, and resolved inconsistencies in user activation state across systems.</p></div></div></div>
   </section>
 
   <section id="skills">
-    <div class="section-head">
-      <h2>Skills</h2>
+    <div class="sh"><h2>Skills</h2><p>Filter by what you are hiring for.</p></div>
+    <div class="chips" id="chips">
+      <button class="chip" aria-pressed="false" data-f="all">Show all</button>
+      <button class="chip" aria-pressed="false" data-f="Rails">Rails</button>
+      <button class="chip" aria-pressed="false" data-f="Database">Database</button>
+      <button class="chip" aria-pressed="false" data-f="Reliability">Reliability</button>
+      <button class="chip" aria-pressed="false" data-f="Leadership">Leadership</button>
     </div>
-    <div class="skills-grid">
-      <div>
-        <div class="skill-group-title">ENGINEERING LEADERSHIP</div>
-        <div class="skill-list">Code review &amp; quality standards<br>Incident management &amp; postmortems<br>Mentorship &amp; coaching<br>Sprint planning</div>
-      </div>
-      <div>
-        <div class="skill-group-title">BACKEND ARCHITECTURE</div>
-        <div class="skill-list">API design &amp; REST standards<br>Microservices<br>Database query optimization<br>CI/CD pipelines<br>Redis caching</div>
-      </div>
-      <div>
-        <div class="skill-group-title">TECHNICAL</div>
-        <div class="skill-list">Ruby on Rails<br>PostgreSQL<br>Node.js<br>TypeScript<br>System design</div>
-      </div>
-      <div>
-        <div class="skill-group-title">DOMAINS</div>
-        <div class="skill-list">Order management<br>Payments &amp; refunds<br>Multi-tenant SaaS<br>Messaging &amp; SMS delivery</div>
-      </div>
+    <div class="skg" id="skg">
+      <div class="sk"><h3>Engineering leadership</h3><div>
+        <span data-t="Leadership Reliability">Code review &amp; quality standards</span>
+        <span data-t="Leadership Reliability">Incident management &amp; postmortems</span>
+        <span data-t="Leadership">Mentorship &amp; coaching</span>
+        <span data-t="Leadership">Sprint planning</span></div></div>
+      <div class="sk"><h3>Backend architecture</h3><div>
+        <span data-t="Rails">API design &amp; REST standards</span>
+        <span data-t="Rails Reliability">Microservices</span>
+        <span data-t="Database">Database query optimization</span>
+        <span data-t="Reliability">CI/CD pipelines</span>
+        <span data-t="Database Reliability">Redis caching</span></div></div>
+      <div class="sk"><h3>Technical</h3><div>
+        <span data-t="Rails">Ruby on Rails</span>
+        <span data-t="Database">PostgreSQL</span>
+        <span data-t="Rails">Node.js</span>
+        <span data-t="Rails">TypeScript</span>
+        <span data-t="Rails Reliability">System design</span></div></div>
+      <div class="sk"><h3>Domains</h3><div>
+        <span data-t="Rails">Order management</span>
+        <span data-t="Rails Database">Payments &amp; refunds</span>
+        <span data-t="Rails Reliability">Multi-tenant SaaS</span>
+        <span data-t="Rails">Messaging &amp; SMS delivery</span></div></div>
     </div>
   </section>
 
   <section id="education">
-    <div class="section-head">
-      <h2>Education</h2>
-    </div>
-    <div class="edu-row">
-      <span class="edu-name">M.Sc, Computer Science — Dayalbagh Educational Institute</span>
-      <span class="edu-meta">2020 · GPA 9.0/10</span>
-    </div>
-    <div class="edu-row">
-      <span class="edu-name">B.Sc, Computer Science — Dayalbagh Educational Institute</span>
-      <span class="edu-meta">2019 · GPA 9.2/10</span>
+    <div class="sh"><h2>Education</h2></div>
+    <div class="sc" style="padding:8px 24px">
+      <div class="er"><b>M.Sc, Computer Science · Dayalbagh Educational Institute</b><span class="mono">2020 · GPA 9.0/10</span></div>
+      <div class="er"><b>B.Sc, Computer Science · Dayalbagh Educational Institute</b><span class="mono">2019 · GPA 9.2/10</span></div>
     </div>
   </section>
+</main>
 
-  <footer>
-    <span class="note">Based in Agra, India · Open to freelance and contract Rails work</span>
-    <a class="cta" href="mailto:agarwalsakshi0504@gmail.com">Get in touch →</a>
-  </footer>
+<section class="contact" id="contact">
+  <div class="w">
+    <h2>Looking for a senior Rails engineer?</h2>
+    <p class="lede">I'm open to full-time roles, remote or relocation, in any location. Reach me the way that suits you.</p>
+    <div class="cg">
+      <a class="cc" href="mailto:agarwalsakshi0504@gmail.com"><span class="ci">✉</span><span><small>Email</small><strong>agarwalsakshi0504@gmail.com</strong></span><button class="cp" data-copy="agarwalsakshi0504@gmail.com">Copy</button></a>
+      <a class="cc" href="tel:+918077446657"><span class="ci">☎</span><span><small>Call</small><strong>+91 80774 46657</strong></span><button class="cp" data-copy="+918077446657">Copy</button></a>
+      <a class="cc" href="https://wa.me/918077446657" target="_blank" rel="noopener"><span class="ci">💬</span><span><small>WhatsApp</small><strong>Message me</strong></span></a>
+      <a class="cc" href="https://www.linkedin.com/in/sakshi-agarwal-681866176/" target="_blank" rel="noopener"><span class="ci">in</span><span><small>LinkedIn</small><strong>sakshi-agarwal</strong></span></a>
+    </div>
+  </div>
+</section>
+<footer><div class="w">© 2026 Sakshi Agarwal · Based in Agra, India · Working anywhere</div></footer>
+<div id="toast" role="status"></div>
 
-</div>
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* theme */
+var root=document.documentElement;
+try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
+$('#theme').onclick=function(){
+  var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  var n=dark?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}
+};
+
+/* terminal */
+var lines=[
+ ['irb> ','sakshi = Engineer.find_by(name: "Sakshi Agarwal")'],
+ ['=> ','#<Engineer\n     role: "Senior Rails Engineer",\n     experience: "6+ years",\n     stack: ["Rails", "PostgreSQL", "Redis", "React"],\n     uptime: "99.9%">'],
+ ['irb> ','sakshi.open_to'],
+ ['=> ','"Full-time · remote or relocation · anywhere"'],
+ ['irb> ','sakshi.contact'],
+ ['=> ','"agarwalsakshi0504@gmail.com"']
+];
+var tc=$('#tc');
+function render(upto,partial){
+  var h='';
+  for(var i=0;i<upto;i++)h+=lineHTML(lines[i],lines[i][1]);
+  if(partial!=null)h+=lineHTML(lines[upto],partial)+'<span class="caret"></span>';
+  tc.innerHTML=h;
+}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function lineHTML(l,txt){
+  var isIn=l[0].indexOf('irb')===0;
+  return '<span class="pr">'+l[0]+'</span>'+(isIn?'<span class="k">'+esc(txt)+'</span>':'<span class="s">'+esc(txt)+'</span>')+'\n';
+}
+if(reduce){render(lines.length)}else{
+  var li=0,ci=0;
+  (function step(){
+    if(li>=lines.length){render(lines.length);return}
+    var l=lines[li],isIn=l[0].indexOf('irb')===0;
+    if(isIn){
+      ci++;render(li,l[1].slice(0,ci));
+      if(ci>=l[1].length){li++;ci=0;setTimeout(step,350)}else setTimeout(step,28)
+    }else{li++;render(li);setTimeout(step,450)}
+  })();
+}
+
+/* counters */
+function count(el){
+  var to=+el.dataset.to,dec=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'',s=null;
+  function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1100,1),e=1-Math.pow(1-p,3);
+    el.textContent=pre+(to*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(f)}
+  requestAnimationFrame(f);
+}
+if(!reduce&&'IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);io.unobserve(e.target)}})},{threshold:.6});
+  $$('.mn').forEach(function(n){io.observe(n)});
+}
+
+/* experience tabs */
+$$('.tab').forEach(function(b){b.onclick=function(){
+  $$('.tab').forEach(function(x){x.setAttribute('aria-selected',x===b)});
+  $$('.panel').forEach(function(p){p.hidden=p.id!==b.getAttribute('aria-controls')});
+}});
+
+/* projects accordion */
+$$('.pj button').forEach(function(b){b.onclick=function(){
+  var p=b.parentNode,open=p.dataset.open==='true';
+  p.dataset.open=!open;b.setAttribute('aria-expanded',!open);
+}});
+
+/* skill filter */
+var skg=$('#skg');
+$$('.chip').forEach(function(c){c.onclick=function(){
+  var f=c.dataset.f,was=c.getAttribute('aria-pressed')==='true';
+  $$('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});
+  $$('.sk').forEach(function(s){s.classList.remove('dim')});
+  $$('.sk span').forEach(function(s){s.classList.remove('hit')});
+  if(was||f==='all')return;
+  c.setAttribute('aria-pressed','true');
+  $$('.sk').forEach(function(s){s.classList.add('dim')});
+  $$('.sk span').forEach(function(s){if((' '+s.dataset.t+' ').indexOf(' '+f+' ')>-1)s.classList.add('hit')});
+}});
+
+/* copy */
+var toast=$('#toast'),tt;
+$$('.cp').forEach(function(b){b.onclick=function(e){
+  e.preventDefault();e.stopPropagation();
+  var v=b.dataset.copy;
+  function done(){toast.textContent='Copied '+v;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},1800)}
+  if(navigator.clipboard)navigator.clipboard.writeText(v).then(done,done);else done();
+}});
+})();
+</script>
 </body>
 </html>
